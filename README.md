@@ -16,13 +16,21 @@ Always happy to connect — mauriurraco@gmail.com
 
 I'm a Software Engineer with +10 years of experience building across the stack.
 
-- 🛠️ Software Engineer [@Grapevine](https://www.grapevine.org/) (early engineer, working closely with product & CTO)
 - 🧱 Backend-leaning, but comfortable anywhere between the browser and the database
 - ⚙️ Main stack: Python (Django), TypeScript, Angular, PostgreSQL
 - 🚀 Experience taking products from idea to production, with a focus on performance and maintainability
 - 🤖 Exploring applied AI: LLMs, RAG, and AI-assisted development workflows
 <!-- - 🧱 Building reliable systems across backend, frontend, and infrastructure -->
 <!-- - 🧱 Backend-leaning, but small teams don't let you specialise: I go where the product needs me -->
+
+### 💼 Before
+
+- **Grapevine** (2020–2026): joined as the third engineer and became the largest contributor to the Django backend. Owned the Stripe integration behind about $47M in donations and built the messaging system end to end.
+- **Radix DLT** (blockchain tooling) and **Inria** (research engineer).
+
+### 📦 Open source
+
+[spring-boot-jwt](https://github.com/murraco/spring-boot-jwt) (1.7k stars) · [jekyll-theme-minimal-resume](https://github.com/murraco/jekyll-theme-minimal-resume) (550 stars) · [node-jwt](https://github.com/murraco/node-jwt) · [node-url-shortener](https://github.com/murraco/node-url-shortener)
 
 ### 🧠 How I work
 
