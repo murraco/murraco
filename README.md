@@ -22,4 +22,4 @@ I'm a Senior Software Engineer with 10+ years of experience building across the 
 - Iterate quickly and validate ideas early
 - Balance product needs with technical quality
 
-📫 [LinkedIn](https://www.linkedin.com/in/murraco) · [Email](mailto:mauriurraco@gmail.com) · [Resume](https://minimal-resume-theme.netlify.app)
+📫 [LinkedIn](https://www.linkedin.com/in/murraco) · [Email](mailto:mauriurraco@gmail.com)
